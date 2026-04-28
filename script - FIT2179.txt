@@ -1,0 +1,80 @@
+Tittle: The Unfinished Chorus: Six Years of Lies, Logic, and the Human War for Bitcoin
+
+
+
+Chapter 1: Six Years of Emotion: The Story Bitcoin's Sentiment Never Finished Telling
+
+For six years, Bitcoin didn't just move — it felt. When the market bled in 2018 and again in 2022, fear swept through every trader, every chart, every decision. Then came 2021, and with it, a wave of greed so intense it pushed sentiment to its absolute ceiling. Yet beneath all that emotion, price told a quieter, different story — one that sentiment could never quite predict.
+The cycle, when traced, was hauntingly familiar — greed at the peak, fear at the floor, and the crowd always arriving too late. The loudest trading always happened at the worst moments, confirming what the data made impossible to ignore: the market doesn't run on logic — it runs on feeling.
+
+Chapter 2: The Market Spoke in Volume, It Lied In Divergence
+
+Beneath Bitcoin's price swings lived something more mechanical — the raw pressure of volume and the hidden lies of divergence. During calm periods, volume whispered quietly in the background. But the moment panic or euphoria struck, it roared. The 2021 bull run didn't just feel massive — it was massive, with trading volume exploding to levels never seen before, fuelled entirely by emotional extremes.
+But volume alone didn't tell the full story. Beneath the surface, divergence gaps and fake-out signals fired constantly — sometimes even when the market looked perfectly still. The "Velocity Trap" was real: moments where price moved sharply, sentiment screamed urgency, yet the signal was hollow. The market, it turned out, was just as capable of lying as the crowd that traded it.
+
+Chapter 3: Not a Chorus - A Debate: The Very Human War Over Bitcoins Narrative
+Web and Mobile platforms dominate the Bitcoin conversation, but volume means nothing without voice. The most influential accounts pull sentiment in opposite directions — loud optimists and vocal pessimists tug at the narrative, while the majority sit quietly on the fence.
+Pull back further, and every country tells its own story. From Korea's deep skepticism to Hong Kong's cautious optimism, no region speaks in unison. Bitcoin's social world is not a chorus — it's a heated, fragmented, and very human debate.
+
+
+2021 spike: "Bitcoin euphoria peaked — market hit extreme greed territory in 2021."
+2022 crash: "Sentiment collapsed sharply as Bitcoin prices plummeted in 2022."
+
+Image 3
+
+Cycle arrow: "Market cycles from fear to greed, then back again."
+November 2021: "Peak price met peak greed — the ultimate market top."
+
+Image 4
+
+2021 spike: "Highest ever trading volume occurred during extreme greed in 2021."
+2018–2019: "Low volume suggests minimal interest during early bear market period."
+
+Image 5
+
+Upper-left: "Bitcoin's journey begins — low volume, high divergence from the start."
+2020–2021: "Divergence surged as Bitcoin's bull run defied market expectations entirely."
+
+Image 8
+
+Upper-left: "Small accounts stay positive but rarely influence the wider conversation."
+Largest bubble: "Biggest reach, near-neutral sentiment — loud voices say very little."
+
+Image 11
+
+Negative impact: "Market trackers generate noise but deliver negative engagement overall."
+Web bar: "Web dominates volume yet produces surprisingly weak sentiment quality."
+[17/4, 21:03] ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎: Image 1 – Bitcoin Market Sentiment Regimes
+
+Annotate the 2021 Extreme Greed spike (orange line hitting ~95) — white space exists just above and to the right of that peak
+Annotate the 2022 crash drop where sentiment collapses — plenty of space in the upper right quadrant
+
+Image 3 – Tracing the Cycle (Scatter Plot)
+
+The large empty upper-left area is perfect for a summary annotation explaining the cycle direction (the arrow path)
+Annotate November 2021 dot (highest BTC price + extreme greed) — white space sits above it
+
+Image 4 – Do We Only Trade When We Panic or Rejoice?
+
+Annotate the massive 2021 volume spike (Extreme Greed in orange) — white space above the peak around 2200B
+The 2018–2019 low volume period in the bottom left has open space worth calling out
+
+Image 5 – The Pulse and the Pressure
+
+The large white space in the upper-left (Nov 2017 – early 2018) before volume picks up is ideal for a context-setting annotation
+Annotate the 2020–2021 divergence surge where the orange line peaks near 100
+
+Image 8 – Who Owns The Conversation
+
+The upper-left quadrant (Quiet Optimists with small reach) has lots of white space and an interesting story
+Annotate the largest bubble on the far right — high reach, near-neutral sentiment, which is counterintuitive
+
+Image 11 – Sentiment-Engagement Paradox
+
+The negative engagement impact for Market Trackers and Misc (bottom left) is surprising and the space below the axis is open
+Annotate the Web bar dominating volume vs its modest polarity score — directly above the bar has room
+
+Chapter 5: The Market Always Wins
+Three chapters, one truth. Bitcoin runs not on code or logic, but on the rawest of human impulses — fear, greed, and the desperate need to belong to a movement. Sentiment swings like a pendulum from euphoria to despair, always arriving too late to save the crowd from itself. Volume amplifies every emotion, roaring loudest at the worst moments, while divergence and false signals expose a market perfectly willing to deceive. And across every platform, every timezone, every language — the debate rages on, fractured and deeply human, with no single voice, no single truth. The chart never lies. But the people reading it always do.
+
+Chapter 4: More Noise, Less Truth - How The Biggest Platforms Drowned Out the Signal
